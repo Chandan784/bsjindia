@@ -1,9 +1,9 @@
 
 const SITE_CONFIG = {
   company: {
-    name: "B.S.J Tooling Technology Limited",
+    name: "B.S.J Automation Technology Limited",
     shortName: "BSJ",
-    tagline: "Precision Tooling. Smarter Manufacturing.",
+    tagline: "Precision Automation. Smarter Manufacturing.",
     description:
       "Injection mold development and manufacturing for automotive, electronics, smart home and healthcare applications.",
     established: 2010,
@@ -13,9 +13,9 @@ const SITE_CONFIG = {
   },
 
   contact: {
-    email: "YOUR_EMAIL@example.com",
-    phone: "+86 YOUR_PHONE_NUMBER",
-    address: "Dongguan, Guangdong, China"
+    email: "info@bsjinida.com",
+    phone: "+91 7498714509",
+    address: "pune, india"
   },
 
   theme: {
@@ -25,8 +25,8 @@ const SITE_CONFIG = {
   },
 
   logo: {
-    image: "https://placehold.co/180x65/ffffff/0b3b70?text=BSJ+LOGO",
-    alt: "BSJ Tooling Technology logo"
+    image: "/assets/images/bsj_automation_technology_logo.png",
+    alt: "BSJ Automation Technology logo"
   },
 
   images: {
@@ -99,32 +99,70 @@ const SITE_CONFIG = {
     }
   ]
   ,
-  clients: [
-    {
-      name: "Client Company 1",
-      logo: "https://placehold.co/220x100/ffffff/0b3b70?text=Client+Logo",
-      website: "",
-      alt: "Client Company 1 logo"
-    },
-    {
-      name: "Client Company 2",
-      logo: "https://placehold.co/220x100/ffffff/0b3b70?text=Client+Logo",
-      website: "",
-      alt: "Client Company 2 logo"
-    },
-    {
-      name: "Client Company 3",
-      logo: "https://placehold.co/220x100/ffffff/0b3b70?text=Client+Logo",
-      website: "",
-      alt: "Client Company 3 logo"
-    },
-    {
-      name: "Client Company 4",
-      logo: "https://placehold.co/220x100/ffffff/0b3b70?text=Client+Logo",
-      website: "",
-      alt: "Client Company 4 logo"
-    }
-  ],
+  
+clients: [
+  {
+    name: "Continental",
+    logo: "https://www.continental.com/en/",
+    website: "https://www.continental.com/",
+    alt: "Continental logo"
+  },
+  {
+    name: "Valeo",
+    logo: "https://cdn.simpleicons.org/valeo/00529B",
+    website: "https://www.valeo.com/",
+    alt: "Valeo logo"
+  },
+  {
+    name: "Foxconn",
+    logo: "https://cdn.simpleicons.org/foxconn/000000",
+    website: "https://www.foxconn.com/",
+    alt: "Foxconn logo"
+  },
+  {
+    name: "LEGO",
+    logo: "https://cdn.simpleicons.org/lego/E3000B",
+    website: "https://www.lego.com/",
+    alt: "LEGO logo"
+  },
+  {
+    name: "Philips",
+    logo: "https://cdn.simpleicons.org/philips/0050A4",
+    website: "https://www.philips.com/",
+    alt: "Philips logo"
+  },
+  {
+    name: "Amazon",
+    logo: "https://cdn.simpleicons.org/amazon/000000",
+    website: "https://www.amazon.com/",
+    alt: "Amazon logo"
+  },
+  {
+    name: "Luxshare ICT",
+    logo: "",
+    website: "https://www.luxshare-ict.com/",
+    alt: "Luxshare ICT logo"
+  },
+  {
+    name: "Sunwoda",
+    logo: "",
+    website: "https://www.sunwoda.com/",
+    alt: "Sunwoda logo"
+  },
+  {
+    name: "Unilever",
+    logo: "https://cdn.simpleicons.org/unilever/1F36C7",
+    website: "https://www.unilever.com/",
+    alt: "Unilever logo"
+  },
+  {
+    name: "P&G",
+    logo: "https://cdn.simpleicons.org/proctergamble/003DA5",
+    website: "https://us.pg.com/",
+    alt: "Procter & Gamble logo"
+  }
+],
+
 
 
 

@@ -19,11 +19,7 @@ function renderHeader() {
             alt="${SITE_CONFIG.logo.alt}"
             class="h-11 w-24 object-contain"
             onerror="this.style.display='none'">
-          <span class="text-xl font-black tracking-tight text-slate-900">
-            ${SITE_CONFIG.company.shortName}<span class="text-blue-600">.</span>
-            <span class="block text-[9px] uppercase tracking-widest text-slate-500">
-              Tooling Technology
-            </span>
+        
           </span>
         </a>
 
