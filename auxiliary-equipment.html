@@ -1,945 +1,747 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore BSJ auxiliary equipment for plastic processing, including temperature controllers, dehumidifiers, dryers, chillers, granulators, mixers and material handling equipment.">
-  <meta name="keywords" content="auxiliary equipment, plastic processing equipment, mold temperature controller, hopper dryer, industrial chiller, plastic granulator, dehumidifier">
-  <title>Auxiliary Equipment | BSJ Automation Technology</title>
+
+  <title>BSJ Automation Technology Limited</title>
+
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Professional Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              navy: '#0B1F3A',
+              blue: '#164B91',
+              light: '#EAF1F9',
+              amber: '#E7A92D'
+            }
+          }
+        }
+      }
+    }
+  </script>
 </head>
 
-<body class="bg-white text-slate-800">
+<body class="bg-white text-slate-800 antialiased font-sans">
 
-  <!-- Shared Header -->
-  <div id="site-header"></div>
+  <!-- ===================================== -->
+  <!-- HEADER -->
+  <!-- ===================================== -->
 
-  <main>
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
 
-    <!-- HERO SECTION -->
-    <section class="relative overflow-hidden bg-blue-950 text-white">
-      <div class="absolute inset-0 opacity-10">
-        <div class="h-full w-full bg-gradient-to-r from-blue-900 to-slate-950"></div>
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+      <nav class="min-h-20 flex items-center justify-between">
+
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center shrink-0">
+          <img
+            src="/assets/images/bsj_automation_technology_logo.png"
+            alt="BSJ Automation Technology"
+            class="h-12 md:h-14 w-auto object-contain">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden lg:flex items-center gap-8">
+
+          <a href="index.html"
+            class="text-sm font-bold text-brand-blue">
+            Home
+          </a>
+
+          <a href="about.html"
+            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
+            About Us
+          </a>
+
+          <a href="products.html"
+            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
+            Products
+          </a>
+
+          <a href="services.html"
+            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
+            Services
+          </a>
+
+          <a href="contact.html"
+            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
+            Contact Us
+          </a>
+
+        </div>
+
+        <!-- Contact Button -->
+        <div class="hidden lg:block">
+          <a
+            href="contact.html"
+            class="inline-flex items-center gap-3 bg-brand-navy hover:bg-brand-blue text-white text-sm font-bold px-6 py-3.5 rounded transition duration-300">
+
+            Get In Touch
+            <span class="text-brand-amber">↗</span>
+
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="menuBtn"
+          type="button"
+          class="lg:hidden w-11 h-11 flex items-center justify-center border border-slate-200 rounded text-brand-navy hover:bg-slate-50 transition"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="mobileMenu">
+
+          <svg
+            id="menuIcon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="23"
+            height="23"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round">
+
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+
+          </svg>
+
+        </button>
+
+      </nav>
+
+      <!-- Mobile Navigation -->
+      <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-100 py-5">
+
+        <div class="flex flex-col gap-1">
+
+          <a href="index.html"
+            class="px-4 py-3 rounded text-brand-blue font-bold bg-blue-50">
+            Home
+          </a>
+
+          <a href="about.html"
+            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
+            About Us
+          </a>
+
+          <a href="products.html"
+            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
+            Products
+          </a>
+
+          <a href="services.html"
+            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
+            Services
+          </a>
+
+          <a href="contact.html"
+            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
+            Contact Us
+          </a>
+
+          <a href="contact.html"
+            class="mt-3 bg-brand-navy hover:bg-brand-blue text-white text-center font-bold py-4 rounded transition">
+            Get In Touch ↗
+          </a>
+
+        </div>
+
       </div>
 
-      <div class="relative mx-auto max-w-7xl px-6 py-20 lg:py-28">
-        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-amber-400">
-          Our Products
-        </p>
+    </div>
 
-        <h1 class="max-w-3xl text-4xl font-bold leading-tight md:text-6xl">
-          Auxiliary Equipment
+  </header>
+
+
+  <!-- ===================================== -->
+  <!-- HERO SECTION: AUXILIARY EQUIPMENT -->
+  <!-- ===================================== -->
+
+  <section
+    class="relative min-h-[650px] lg:min-h-[720px] flex items-center bg-brand-navy overflow-hidden">
+
+    <!-- Background Image -->
+    <img
+      src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2000&q=85"
+      alt="Industrial auxiliary equipment"
+      class="absolute inset-0 w-full h-full object-cover">
+
+    <!-- Dark Overlay -->
+    <div
+      class="absolute inset-0 bg-gradient-to-r from-[#07182E]/95 via-[#07182E]/80 to-[#07182E]/20">
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-8 py-24 w-full">
+
+      <div class="max-w-3xl">
+
+        <div class="flex items-center gap-3 mb-8">
+
+          <span class="w-10 h-[2px] bg-brand-amber"></span>
+
+          <p class="text-xs md:text-sm uppercase tracking-[.22em] text-blue-100 font-bold">
+            Industrial Auxiliary Equipment
+          </p>
+
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-7xl leading-[1.13] font-extrabold text-white tracking-tight">
+
+          Advanced
+          <span class="text-brand-amber">Auxiliary</span>
+
+          <br>
+
+          Equipment Solutions.
+
         </h1>
 
-        <p class="mt-6 max-w-2xl text-lg leading-8 text-blue-100">
-          Explore auxiliary equipment for plastic processing operations,
-          covering temperature control, material drying, dehumidification,
-          cooling, granulation, mixing and material handling.
+        <p class="mt-7 max-w-2xl text-base md:text-lg leading-8 text-slate-200">
+
+          Reliable industrial auxiliary equipment designed for
+          efficient mold temperature control, consistent heating
+          performance and modern manufacturing processes.
+
         </p>
 
-        <div class="mt-9 flex flex-wrap gap-4">
-          <a href="#product-range"
-             class="rounded-md bg-amber-400 px-7 py-3 font-semibold text-blue-950 transition hover:bg-amber-300">
-            Explore Products
+        <div class="mt-10 flex flex-wrap gap-4">
+
+          <a
+            href="products.html"
+            class="bg-brand-amber hover:bg-amber-500 text-brand-navy px-8 py-4 text-sm font-extrabold rounded transition duration-300">
+
+            Explore Equipment
+            <span class="ml-2">↗</span>
+
           </a>
 
-          <a href="contact.html?product=Auxiliary%20Equipment"
-             class="rounded-md border border-white/40 px-7 py-3 font-semibold text-white transition hover:bg-white hover:text-blue-950">
-            Request Enquiry
+          <a
+            href="contact.html"
+            class="border border-white/50 hover:bg-white hover:text-brand-navy text-white px-8 py-4 text-sm font-bold rounded transition duration-300">
+
+            Enquire Now
+
           </a>
+
         </div>
+
       </div>
-    </section>
 
-    <!-- INTRODUCTION -->
-    <section class="mx-auto max-w-7xl px-6 py-16 lg:py-20">
-      <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
-        <div>
-          <p class="text-sm font-semibold uppercase tracking-widest text-blue-700">
-            Supporting Plastic Processing
-          </p>
+    </div>
 
-          <h2 class="mt-3 text-3xl font-bold leading-tight text-blue-950 md:text-4xl">
-            Equipment for Efficient Production Operations
-          </h2>
+    <!-- Equipment Badge -->
+    <div class="absolute bottom-0 right-0 hidden md:block bg-brand-amber px-10 py-6">
 
-          <p class="mt-6 leading-8 text-slate-600">
-            Auxiliary equipment supports different stages of plastic
-            processing. From preparing and drying raw materials to
-            temperature management, cooling, mixing and material
-            size reduction, each equipment category serves a specific
-            production requirement.
-          </p>
+      <p class="text-xs uppercase tracking-widest font-bold text-brand-navy">
+        Industrial Equipment
+      </p>
 
-          <p class="mt-4 leading-8 text-slate-600">
-            Explore the available equipment range and review the
-            product information to identify equipment suited to
-            your application.
-          </p>
-        </div>
+      <p class="text-2xl font-extrabold text-brand-navy mt-1">
+        Precision Performance
+      </p>
 
-        <div class="rounded-xl bg-slate-100 p-8">
-          <h3 class="text-xl font-bold text-blue-950">
-            Product Range
-          </h3>
+    </div>
 
-          <div class="mt-6 grid grid-cols-2 gap-4">
-            <div class="rounded-lg bg-white p-5">
-              <p class="text-2xl font-bold text-blue-950">03</p>
-              <p class="mt-1 text-sm text-slate-600">Temperature Control</p>
-            </div>
+  </section>
 
-            <div class="rounded-lg bg-white p-5">
-              <p class="text-2xl font-bold text-blue-950">06</p>
-              <p class="mt-1 text-sm text-slate-600">Drying & Dehumidification</p>
-            </div>
 
-            <div class="rounded-lg bg-white p-5">
-              <p class="text-2xl font-bold text-blue-950">02</p>
-              <p class="mt-1 text-sm text-slate-600">Industrial Chillers</p>
-            </div>
 
-            <div class="rounded-lg bg-white p-5">
-              <p class="text-2xl font-bold text-blue-950">10</p>
-              <p class="mt-1 text-sm text-slate-600">Other Auxiliary Equipment</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <!-- ===================================== -->
+  <!-- PRODUCTS -->
+  <!-- ===================================== -->
 
-    <!-- PRODUCT RANGE -->
-    <section id="product-range" class="bg-slate-50 py-16 lg:py-20">
-      <div class="mx-auto max-w-7xl px-6">
+  <section id="products" class="py-24 bg-slate-50">
 
-        <div class="mb-12 max-w-3xl">
-          <p class="text-sm font-semibold uppercase tracking-widest text-blue-700">
-            Explore Our Products
-          </p>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-          <h2 class="mt-3 text-3xl font-bold text-blue-950 md:text-4xl">
-            Auxiliary Equipment Products
-          </h2>
-
-          <p class="mt-4 leading-7 text-slate-600">
-            Browse the equipment range and contact us for product
-            information, technical details and application requirements.
-          </p>
-        </div>
-
-        <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-
-          <!-- PRODUCT 01 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://s.alicdn.com/%40sc04/kf/HTB1CCUsbiYrK1Rjy0Fd763CvVXaq/MTC-Mold-Temperature-Controller-Machine-Price-for-Plastic-Injection-Mould.png"
-                   alt="Mold temperature controller"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Temperature Control</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Mold Temperature Controller Series
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                Designed for mold temperature management with an isolated
-                electronic control panel and machine body for improved
-                heat insulation.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• PID multi-stage temperature control</li>
-                <li>• Temperature accuracy up to ±0.1 °C</li>
-                <li>• 304 stainless steel integrated pipelines</li>
-                <li>• Automatic air-exhausting function</li>
-                <li>• Safety protection and error indication</li>
-                <li>• Claimed power saving up to 35%</li>
-              </ul>
-
-              <a href="contact.html?product=Mold%20Temperature%20Controller%20Series"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 02 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://iprorwxhljlqlr5q.leadongcdn.com/cloud/liBprKnrllSRkikqillnio/1-460-460.jpg"
-                   alt="High temperature oil circulation temperature controller"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Temperature Control</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                High Temperature Oil Circulation Temperature Control Machine Series
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                High-temperature oil circulation equipment featuring
-                a high-temperature coupling pump and integrated
-                stainless steel pipeline design.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Temperature range: +25°C–300°C (as specified)</li>
-                <li>• Pipeline explosion-proof device</li>
-                <li>• Automatic exhaust after startup</li>
-                <li>• Oil pump anti-pumping function</li>
-                <li>• Optional RS485 communication</li>
-                <li>• Microcomputer or optional PLC control</li>
-              </ul>
-
-              <a href="contact.html?product=High%20Temperature%20Oil%20Circulation%20Temperature%20Control%20Machine"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 03 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://s.alicdn.com/%40sc04/kf/HTB1CCUsbiYrK1Rjy0Fd763CvVXaq/MTC-Mold-Temperature-Controller-Machine-Price-for-Plastic-Injection-Mould.png"
-                   alt="Die-casting machine temperature controller illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Temperature Control</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Die-Casting Machine Dedicated Temperature Controller Series
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A dedicated temperature controller series for
-                die-casting machine applications, featuring a
-                non-shaft seal magnetic pump.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Temperature range: +25°C–350°C (as specified)</li>
-                <li>• Non-shaft seal magnetic pump</li>
-                <li>• 304 stainless steel integrated pipeline</li>
-                <li>• Heating power switching function</li>
-                <li>• Optional RS485 communication</li>
-                <li>• Microcomputer or optional PLC control</li>
-              </ul>
-
-              <a href="contact.html?product=Die-Casting%20Machine%20Dedicated%20Temperature%20Controller"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 04 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/202f0j00rymkZdVIdJbn/Honeycomb-Rotor-Type-Dehumidifying-Drying-and-Feeding-System-Dryer.webp"
-                   alt="Integrated dehumidification dryer system"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Drying & Dehumidification</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                NFD Environmentally Friendly Three-Machine Integrated Dehumidification Dryer Series
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                An integrated dehumidification, drying and feeding
-                system for plastic raw material preparation.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Dew point down to -40°C</li>
-                <li>• Optional -50°C dew point</li>
-                <li>• PID temperature control</li>
-                <li>• All-stainless-steel feeding system</li>
-                <li>• Standard configuration for 3 machines</li>
-                <li>• Optional configuration for up to 6 machines</li>
-                <li>• Optional dew point meter</li>
-              </ul>
-
-              <a href="contact.html?product=NFD%20Integrated%20Dehumidification%20Dryer"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 05 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/202f0j00rymkZdVIdJbn/Honeycomb-Rotor-Type-Dehumidifying-Drying-and-Feeding-System-Dryer.webp"
-                   alt="ND series honeycomb rotor dehumidifier illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Drying & Dehumidification</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                ND Series Honeycomb Rotor Dehumidifier
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A honeycomb rotor dehumidification system using PID
-                temperature control to manage regeneration temperature.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• PID regeneration temperature control</li>
-                <li>• Efficient cooler structure</li>
-                <li>• Designed for lower return-air temperature</li>
-                <li>• Supports low dew-point operation</li>
-                <li>• Optional heating and drying temperature table</li>
-                <li>• Return-air filters</li>
-              </ul>
-
-              <a href="contact.html?product=ND%20Series%20Honeycomb%20Rotor%20Dehumidifier"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 06 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/202f0j00rymkZdVIdJbn/Honeycomb-Rotor-Type-Dehumidifying-Drying-and-Feeding-System-Dryer.webp"
-                   alt="NSD series honeycomb rotor dehumidifier illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Drying & Dehumidification</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                NSD Series Honeycomb Rotor Dehumidifier
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                An automated dehumidification system featuring a
-                honeycomb runner with Japanese ceramic fiber as
-                its base material.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Independent drying, dehumidification and feeding</li>
-                <li>• PID drying temperature control</li>
-                <li>• PID regeneration temperature control</li>
-                <li>• PLC touch screen</li>
-                <li>• Protection circuits</li>
-                <li>• Shutdown-delay dehumidification function</li>
-              </ul>
-
-              <a href="contact.html?product=NSD%20Series%20Honeycomb%20Rotor%20Dehumidifier"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 07 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/2f0j00ZqDkiCrGAIbN/75kg-100kg-50kg-Plastic-Hopper-Dryer-Dehumidifier-Plastic-Pellets-Dryer-Hopper-Injection.jpg"
-                   alt="Stainless steel hopper dryer"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Drying Equipment</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Stainless Steel Hopper Dryer
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A hopper dryer with stainless steel parts contacting
-                raw material. Its hot-air down-blowing and whirlwind
-                air-exhausting design supports uniform drying.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Stainless steel material-contact parts</li>
-                <li>• Hot-air down-blowing design</li>
-                <li>• Whirlwind air exhausting</li>
-                <li>• Adjustable overheat safeguard</li>
-                <li>• Optional 7-day timer</li>
-              </ul>
-
-              <a href="contact.html?product=Stainless%20Steel%20Hopper%20Dryer"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 08 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/202f0j00rymkZdVIdJbn/Honeycomb-Rotor-Type-Dehumidifying-Drying-and-Feeding-System-Dryer.webp"
-                   alt="Large dehumidifying drying system illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Drying & Dehumidification</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Large Dehumidifying Drying System
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A large-scale dehumidification dryer system for
-                applications involving high plastic material
-                consumption and low dew-point requirements.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• PET processing capacity stated up to 8000 kg/h</li>
-                <li>• Drying air volume up to 8000 m³/hour</li>
-                <li>• Insulated tank capacity up to 10000 L</li>
-                <li>• Effective PET loading stated as 8000 kg</li>
-                <li>• Final moisture content stated below 0.004%</li>
-              </ul>
-
-              <a href="contact.html?product=Large%20Dehumidifying%20Drying%20System"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 09 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://korean.climate-testchamber.com/photo/ps140135360-liyi_stainless_steel_hot_air_oven_plc_controller_industrial_drying_oven.jpg"
-                   alt="Industrial hot-air oven"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Drying Equipment</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Hot-Air Oven
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A hot-air oven with PID temperature control and an
-                insulated door designed to maintain internal temperature
-                and support even drying.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Accurate PID temperature control</li>
-                <li>• Insulated, air-proof door</li>
-                <li>• Stainless steel tray and liner</li>
-                <li>• 24-hour timer</li>
-                <li>• Overheat protection</li>
-                <li>• Motor overload relay</li>
-                <li>• Customizable tray and inner dimensions</li>
-              </ul>
-
-              <a href="contact.html?product=Hot-Air%20Oven"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 10 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/2f0j00rMhekEtWCmco/Plastic-Granule-Auto-Loader-for-Injection-Moulding-Machine.jpg"
-                   alt="Plastic material suction machine illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Material Handling</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                NAL Suction Machine Series
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                The supplied product information for this series
-                describes temperature-control and drying features.
-                The correct suction-machine specifications require
-                confirmation.
-              </p>
-
-              <p class="mt-4 rounded-md bg-amber-50 p-3 text-xs leading-6 text-amber-900">
-                Technical note: The description supplied for NAL
-                currently duplicates the Hot-Air Oven description.
-                Please confirm the correct specifications before
-                publishing technical claims.
-              </p>
-
-              <a href="contact.html?product=NAL%20Suction%20Machine%20Series"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 11 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://irrorwxhqinqlm5m.leadongcdn.com/cloud/qnBppKmnRlkSrrkkoolrj/lengshuiji.jpg"
-                   alt="Water and air industrial chiller illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Industrial Cooling</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Water/Air Industrial Chiller Series
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                An industrial chiller series featuring compressor,
-                evaporator, condenser and electronic temperature
-                control components.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Imported compressor selection</li>
-                <li>• Stainless steel water tank evaporator</li>
-                <li>• Water-cooled condenser with copper tubes</li>
-                <li>• Water temperature control: 5–25°C</li>
-                <li>• Compressor overload protection</li>
-                <li>• Circulating pump overload protection</li>
-                <li>• Microcomputer operation panel</li>
-              </ul>
-
-              <a href="contact.html?product=Water%20Air%20Industrial%20Chiller%20Series"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 12 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://irrorwxhqinqlm5m.leadongcdn.com/cloud/qnBppKmnRlkSrrkkoolrj/lengshuiji.jpg"
-                   alt="Open water industrial chiller illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Industrial Cooling</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Open Water Industrial Chiller
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                An industrial chiller with a water-cooled condenser,
-                electronic temperature controller and microcomputer
-                operation panel.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Water-cooled condenser</li>
-                <li>• Water temperature control: 5–25°C</li>
-                <li>• Compressor overload protection</li>
-                <li>• Circulating pump overload protection</li>
-                <li>• System low-pressure protection</li>
-                <li>• Operating status and fault display</li>
-              </ul>
-
-              <a href="contact.html?product=Open%20Water%20Industrial%20Chiller"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 13 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://www.aumax-plast.com/data/watermark/20210927/61513709813f6.jpg"
-                   alt="NPM low speed plastic granulator illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Size Reduction</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                NPM Low Speed Granulators
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A low-speed granulator with integrated tooth-knife
-                and claw-knife design for coarse and fine crushing.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Taiwan geared motor</li>
-                <li>• Integrated tooth and claw knife design</li>
-                <li>• Microcomputer detection</li>
-                <li>• Automatic reverse and alarm function</li>
-                <li>• Stainless steel feed box</li>
-                <li>• Screen-free crushing design</li>
-              </ul>
-
-              <a href="contact.html?product=NPM%20Low%20Speed%20Granulators"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 14 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://www.aumax-plast.com/uploadfile/2017/0802/20170802072331118.jpg"
-                   alt="Medium speed plastic pulverizer illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Size Reduction</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Medium Speed Pulverizer
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A pulverizer with a claw-type tool and adjustable
-                movable blade design. Its low-speed crushing design
-                is intended to reduce dust and operating noise.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Adjustable movable blade design</li>
-                <li>• Low-speed rotary operation</li>
-                <li>• Sound-insulated material box</li>
-                <li>• Easy-disassembly design</li>
-                <li>• Mobile body with casters</li>
-                <li>• Feed inlet magnet for iron impurities</li>
-              </ul>
-
-              <a href="contact.html?product=Medium%20Speed%20Pulverizer"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 15 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/203f0j00iNQoCKSEnOrR/Plastic-Granules-Plastic-Granulator-Crusher-Machine-Plastic-Granulator-Machine-Recycling.webp"
-                   alt="Strong and fast industrial granulator illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Size Reduction</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Strong &amp; Fast Granulators
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A steel-body granulator with different cutter designs
-                for processing hard and soft materials.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Steel machine body</li>
-                <li>• Claw blade for hard materials</li>
-                <li>• Flat fixed cutter for softer materials</li>
-                <li>• Bearing and oil-seal design</li>
-                <li>• Sound-proof partition</li>
-                <li>• Touch operation design</li>
-              </ul>
-
-              <a href="contact.html?product=Strong%20and%20Fast%20Granulators"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 16 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/203f0j00HvhCdTgarmby/Plastic-Master-Batch-Volumetric-Dosing-Machine-Color-Feeder.webp"
-                   alt="Color masterbatch measuring machine illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Dosing & Measuring</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Color Volume Master Batch Measuring Machine
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A measuring machine for color masterbatch and
-                proportioned material addition, featuring a
-                microprocessor controller.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Stainless steel construction</li>
-                <li>• Microprocessor controller</li>
-                <li>• Quick-change screw and casing</li>
-                <li>• Removable metering station</li>
-                <li>• Side window for material observation</li>
-                <li>• Designed for proportioned material measurement</li>
-              </ul>
-
-              <a href="contact.html?product=Color%20Volume%20Master%20Batch%20Measuring%20Machine"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 17 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://www.hastek.com.tr/assets/images/products/76/wsb-cok-komponentli-gravimetrik-dozajlayici-1660209887-400x400.jpg"
-                   alt="Weighing dosing machine illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Dosing & Measuring</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Weighing Dosing Machine
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A weighing and dosing machine designed to measure
-                and mix raw materials by weight, with recipe memory
-                and automatic repeat calibration.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Uniform material metering and mixing</li>
-                <li>• Processes up to four raw materials</li>
-                <li>• Automatic repeat calibration</li>
-                <li>• Recipe memory for up to 56 groups</li>
-                <li>• Folding and removable design</li>
-                <li>• Optional pneumatic or motor-driven screw devices</li>
-              </ul>
-
-              <a href="contact.html?product=Weighing%20Dosing%20Machine"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 18 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/202f0j00mfRbYzDIhOuA/Multiple-Layers-Fluorescent-Powder-Vibrating-Sifter-Pigment-Blocks-Powders-Round-Vibro-Sieve.webp"
-                   alt="Industrial vibrating screener illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Screening Equipment</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Vibrating Screener
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A vibrating screener for classifying grains and
-                powders and filtering liquids. Material-contact
-                parts are made of stainless steel.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Grain and powder classification</li>
-                <li>• Liquid filtration applications</li>
-                <li>• Stainless steel material-contact parts</li>
-                <li>• Sieve apertures: Φ7, Φ3 and Φ2</li>
-                <li>• Moving spring design to absorb vibration noise</li>
-                <li>• Custom specifications available</li>
-              </ul>
-
-              <a href="contact.html?product=Vibrating%20Screener"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 19 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://cdn.merheinflare.com/public-site/products/hot-sale-high-speed-plastic-horizontal-color-mixer/1.jpg"
-                   alt="Horizontal color mixer illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Mixing Equipment</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Horizontal Color Mixer
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A horizontal mixer with a stainless steel barrel
-                and paddle, designed for material mixing and
-                convenient cleaning.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Stainless steel barrel and paddle</li>
-                <li>• Bucket tilts up to 100 degrees</li>
-                <li>• Chain safety protection device</li>
-                <li>• Adjustable mixing timer</li>
-                <li>• Mixing time: 0–30 minutes</li>
-              </ul>
-
-              <a href="contact.html?product=Horizontal%20Color%20Mixer"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 20 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/2f0j00meGWdpPHyJqK/Industrial-Plastic-Mixer-Doser-Machine-Granular-Pellet-Powder-Vertical-Color-Mixer-Dough-50kg-Stainless-Steel.jpg"
-                   alt="Vertical color mixer illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Mixing Equipment</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Vertical Color Mixer
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A vertical mixer with a four-wheel upright design,
-                cycloidal pin gear motor and timed mixing operation.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Compact four-wheel design</li>
-                <li>• Easy to move</li>
-                <li>• Cycloidal pin gear motor</li>
-                <li>• Uniform mixing in a short time</li>
-                <li>• Low energy consumption</li>
-                <li>• Mixing timer: 0–30 minutes</li>
-              </ul>
-
-              <a href="contact.html?product=Vertical%20Color%20Mixer"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-          <!-- PRODUCT 21 -->
-          <article class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-            <div class="flex h-56 items-center justify-center bg-white p-4">
-              <img src="https://image.made-in-china.com/2f0j00meGWdpPHyJqK/Industrial-Plastic-Mixer-Doser-Machine-Granular-Pellet-Powder-Vertical-Color-Mixer-Dough-50kg-Stainless-Steel.jpg"
-                   alt="Vertical stirrer illustrative image"
-                   class="h-full w-full object-contain"
-                   loading="lazy">
-            </div>
-
-            <div class="p-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700">Mixing Equipment</span>
-              <h3 class="mt-2 text-xl font-bold text-blue-950">
-                Vertical Stirrer
-              </h3>
-
-              <p class="mt-3 text-sm leading-7 text-slate-600">
-                A vertical stirring machine with helical circular
-                mixing, designed for mixing plastic raw materials,
-                virgin material, regrind and masterbatch.
-              </p>
-
-              <ul class="mt-4 space-y-2 text-sm text-slate-600">
-                <li>• Helical circular mixing</li>
-                <li>• Plastic raw material and color mixing</li>
-                <li>• Virgin, regrind and masterbatch mixtures</li>
-                <li>• Stainless steel construction</li>
-                <li>• Power control device for safety</li>
-              </ul>
-
-              <a href="contact.html?product=Vertical%20Stirrer"
-                 class="mt-6 inline-block font-semibold text-blue-700 hover:text-amber-600">
-                Enquire About This Product →
-              </a>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ENQUIRY CTA -->
-    <section class="bg-blue-950 py-16 text-white lg:py-20">
-      <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-6 md:flex-row md:items-center">
+      <!-- Section Heading -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
 
         <div class="max-w-2xl">
-          <p class="text-sm font-semibold uppercase tracking-widest text-amber-400">
-            Discuss Your Requirements
+
+          <p class="text-brand-blue text-xs uppercase tracking-[.2em] font-extrabold">
+            Our Product Range
           </p>
 
-          <h2 class="mt-3 text-3xl font-bold md:text-4xl">
-            Looking for the Right Auxiliary Equipment?
+          <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mt-5">
+
+            Industrial Solutions
+            <span class="text-brand-blue">Built for Performance.</span>
+
           </h2>
 
-          <p class="mt-5 leading-8 text-blue-100">
-            Contact our team to discuss your production requirements,
-            equipment selection and application details.
+          <p class="text-slate-500 leading-7 mt-5">
+
+            Explore our mold temperature control solutions
+            for different industrial heating requirements.
+
           </p>
+
         </div>
 
-        <a href="contact.html?product=Auxiliary%20Equipment"
-           class="shrink-0 rounded-md bg-amber-400 px-8 py-4 font-semibold text-blue-950 transition hover:bg-amber-300">
-          Contact Our Team
+        <a
+          href="products.html"
+          class="text-brand-blue font-extrabold text-sm border-b-2 border-brand-amber pb-2 self-start">
+
+          View All Products ↗
+
         </a>
 
       </div>
-    </section>
 
-  </main>
 
-  <!-- Shared Footer -->
-  <div id="site-footer"></div>
+      <!-- Product Grid -->
+   
+<!-- Product Grid -->
+<div class="grid md:grid-cols-2 gap-8 lg:gap-10">
 
-  <!-- Existing Project JavaScript -->
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/components.js"></script>
-  <script src="assets/js/main.js"></script>
+  <!-- WATER TYPE PRODUCT -->
+  <article id="water-type"
+    class="group bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-brand-blue/40 transition-all duration-500">
+
+    <!-- Product Image -->
+    <div class="relative h-[330px] md:h-[390px] overflow-hidden bg-slate-100 flex items-center justify-center">
+
+      <img
+        src="/assets/images/54.jpg"
+        alt="Water-Type Mold Temperature Controller"
+        class="w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-105">
+
+      <span class="absolute top-5 left-5 bg-brand-navy text-white px-4 py-2 text-xs font-extrabold uppercase tracking-wider rounded">
+        Water Type
+      </span>
+
+      <span class="absolute bottom-5 right-5 bg-white/90 backdrop-blur text-brand-navy text-xs font-bold px-4 py-2 rounded shadow-sm">
+        Mold Temperature Controller
+      </span>
+
+    </div>
+
+    <!-- Product Information -->
+    <div class="p-7 md:p-8">
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+
+        <div>
+          <p class="text-xs uppercase tracking-[.18em] font-extrabold text-brand-blue mb-3">
+            Industrial Equipment
+          </p>
+
+          <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy leading-snug">
+            Water-Type Mold Temperature Controller
+          </h3>
+        </div>
+
+        <a
+          href="/water-type-mold-temperature-controller.html"
+          class="shrink-0 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg transition-all duration-300 group/button">
+
+          View Details
+
+          <span class="text-brand-amber text-lg transition-transform duration-300 group-hover/button:translate-x-1">
+            →
+          </span>
+
+        </a>
+
+      </div>
+
+      <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
+
+    </div>
+
+  </article>
+
+
+  <!-- OIL TYPE PRODUCT -->
+  <article id="oil-type"
+    class="group bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-brand-blue/40 transition-all duration-500">
+
+    <!-- Product Image -->
+    <div class="relative h-[330px] md:h-[390px] overflow-hidden bg-slate-100 flex items-center justify-center">
+
+      <img
+        src="/assets/images/55.jpg"
+        alt="Oil-Type Mold Temperature Controller"
+        class="w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-105">
+
+      <span class="absolute top-5 left-5 bg-brand-navy text-white px-4 py-2 text-xs font-extrabold uppercase tracking-wider rounded">
+        Oil Type
+      </span>
+
+      <span class="absolute bottom-5 right-5 bg-white/90 backdrop-blur text-brand-navy text-xs font-bold px-4 py-2 rounded shadow-sm">
+        Mold Temperature Controller
+      </span>
+
+    </div>
+
+    <!-- Product Information -->
+    <div class="p-7 md:p-8">
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+
+        <div>
+          <p class="text-xs uppercase tracking-[.18em] font-extrabold text-brand-blue mb-3">
+            Industrial Equipment
+          </p>
+
+          <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy leading-snug">
+            Oil-Type Mold Temperature Controller
+          </h3>
+        </div>
+
+        <a
+          href="oil-type-mold-temperature-controller.html"
+          class="shrink-0 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg transition-all duration-300 group/button">
+
+          View Details
+
+          <span class="text-brand-amber text-lg transition-transform duration-300 group-hover/button:translate-x-1">
+            →
+          </span>
+
+        </a>
+
+      </div>
+
+      <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
+
+    </div>
+
+  </article>
+
+</div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ===================================== -->
+  <!-- INDUSTRIES -->
+  <!-- ===================================== -->
+
+  <section class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+      <div class="max-w-2xl mb-14">
+
+        <p class="text-brand-blue text-xs uppercase tracking-[.2em] font-extrabold">
+          Industries We Serve
+        </p>
+
+        <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mt-5">
+
+          Supporting Multiple
+          <span class="text-brand-blue">Industries.</span>
+
+        </h2>
+
+      </div>
+
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <!-- Automotive -->
+        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
+
+          <span class="text-brand-amber font-extrabold text-sm">
+            01
+          </span>
+
+          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
+            Automotive
+          </h3>
+
+          <p class="text-sm text-slate-500 leading-7 mt-3">
+            Tooling solutions for automotive component manufacturing.
+          </p>
+
+        </div>
+
+
+        <!-- Electronics -->
+        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
+
+          <span class="text-brand-amber font-extrabold text-sm">
+            02
+          </span>
+
+          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
+            Electronics
+          </h3>
+
+          <p class="text-sm text-slate-500 leading-7 mt-3">
+            Precision manufacturing solutions for electronic components.
+          </p>
+
+        </div>
+
+
+        <!-- Smart Home -->
+        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
+
+          <span class="text-brand-amber font-extrabold text-sm">
+            03
+          </span>
+
+          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
+            Smart Home
+          </h3>
+
+          <p class="text-sm text-slate-500 leading-7 mt-3">
+            Tooling for smart home and connected product applications.
+          </p>
+
+        </div>
+
+
+        <!-- Healthcare -->
+        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
+
+          <span class="text-brand-amber font-extrabold text-sm">
+            04
+          </span>
+
+          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
+            Healthcare
+          </h3>
+
+          <p class="text-sm text-slate-500 leading-7 mt-3">
+            Injection mold solutions for healthcare-related applications.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ===================================== -->
+  <!-- CONTACT CTA -->
+  <!-- ===================================== -->
+
+  <section class="bg-brand-navy py-20">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
+
+      <div>
+
+        <p class="text-brand-amber uppercase text-xs tracking-[.2em] font-extrabold">
+          Let's Work Together
+        </p>
+
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-4">
+          Have a Manufacturing Project?
+        </h2>
+
+        <p class="text-slate-300 mt-4 leading-7">
+          Connect with our team to discuss your requirements.
+        </p>
+
+      </div>
+
+      <a
+        href="mailto:info@bsjinida.com"
+        class="shrink-0 bg-brand-amber hover:bg-amber-500 text-brand-navy font-extrabold px-8 py-4 transition">
+
+        Contact Our Team ↗
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ===================================== -->
+  <!-- FOOTER -->
+  <!-- ===================================== -->
+
+  <footer class="bg-[#07182E] text-slate-400">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14">
+
+      <div class="grid md:grid-cols-3 gap-12">
+
+        <!-- Company -->
+        <div>
+
+          <img
+            src="/assets/images/bsj_automation_technology_logo.png"
+            alt="BSJ Automation"
+            class="h-14 w-auto object-contain brightness-0 invert">
+
+          <p class="text-sm leading-7 mt-6 max-w-sm">
+
+            Precision Automation. Smarter Manufacturing.
+            Engineering industrial solutions for modern manufacturing.
+
+          </p>
+
+        </div>
+
+
+        <!-- Quick Links -->
+        <div>
+
+          <h3 class="text-white font-extrabold mb-6">
+            Quick Links
+          </h3>
+
+          <div class="flex flex-col gap-4 text-sm">
+
+            <a href="index.html" class="hover:text-brand-amber transition">
+              Home
+            </a>
+
+            <a href="about.html" class="hover:text-brand-amber transition">
+              About Us
+            </a>
+
+            <a href="products.html" class="hover:text-brand-amber transition">
+              Products
+            </a>
+
+            <a href="services.html" class="hover:text-brand-amber transition">
+              Services
+            </a>
+
+            <a href="contact.html" class="hover:text-brand-amber transition">
+              Contact Us
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- Contact Information -->
+        <div>
+
+          <h3 class="text-white font-extrabold mb-6">
+            Contact Information
+          </h3>
+
+          <div class="space-y-4 text-sm leading-7">
+
+            <p>📍 Pune, India</p>
+
+            <p>
+              <a
+                href="mailto:info@bsjinida.com"
+                class="hover:text-brand-amber transition">
+
+                info@bsjinida.com
+
+              </a>
+            </p>
+
+            <p>
+              <a
+                href="tel:+917498714509"
+                class="hover:text-brand-amber transition">
+
+                +91 7498714509
+
+              </a>
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Copyright -->
+      <div class="border-t border-white/10 mt-12 pt-7 flex flex-col md:flex-row justify-between gap-4 text-xs">
+
+        <p>
+          © 2026 B.S.J Automation Technology Limited. All rights reserved.
+        </p>
+
+        <p>
+          Precision Automation. Smarter Manufacturing.
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ===================================== -->
+  <!-- MOBILE MENU SCRIPT -->
+  <!-- ===================================== -->
+
+  <script>
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIcon = document.getElementById('menuIcon');
+
+    menuBtn.addEventListener('click', () => {
+
+      const isOpen = !mobileMenu.classList.contains('hidden');
+
+      mobileMenu.classList.toggle('hidden');
+
+      menuBtn.setAttribute(
+        'aria-expanded',
+        String(!isOpen)
+      );
+
+      menuIcon.innerHTML = isOpen
+        ? '<path d="M4 6h16M4 12h16M4 18h16"/>'
+        : '<path d="m18 6-12 12M6 6l12 12"/>';
+
+    });
+
+
+    // Close menu after clicking a navigation link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+
+      link.addEventListener('click', () => {
+
+        mobileMenu.classList.add('hidden');
+
+        menuBtn.setAttribute('aria-expanded', 'false');
+
+        menuIcon.innerHTML =
+          '<path d="M4 6h16M4 12h16M4 18h16"/>';
+
+      });
+
+    });
+
+  </script>
 
 </body>
 </html>
