@@ -6,242 +6,166 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>BSJ Automation Technology Limited</title>
+  <title>BSJ Automation Technology Limited | Industrial Auxiliary Equipment</title>
 
-  <!-- Tailwind CSS -->
+  <meta name="description" content="Explore BSJ Automation Technology's industrial auxiliary equipment, including mold temperature controllers, dehumidifiers, dryers, chillers, granulators and mixers.">
+
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Professional Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Manrope', 'sans-serif']
+            sans: ["Manrope", "sans-serif"]
           },
           colors: {
             brand: {
-              navy: '#0B1F3A',
-              blue: '#164B91',
-              light: '#EAF1F9',
-              amber: '#E7A92D'
+              navy: "#0B1F3A",
+              blue: "#164B91",
+              light: "#EAF1F9",
+              amber: "#E7A92D"
             }
           }
         }
       }
     }
   </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Manrope", sans-serif;
+    }
+
+    .product-card {
+      transition: all .35s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    .mobile-menu.active {
+      display: block;
+    }
+  </style>
 </head>
 
-<body class="bg-white text-slate-800 antialiased font-sans">
+<body class="bg-white text-slate-800">
 
-  <!-- ===================================== -->
   <!-- HEADER -->
-  <!-- ===================================== -->
-
   <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
 
-    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-      <nav class="min-h-20 flex items-center justify-between">
+      <div class="h-20 flex items-center justify-between">
 
-        <!-- Logo -->
-        <a href="index.html" class="flex items-center shrink-0">
+        <a href="#" class="flex items-center gap-3">
+
           <img
             src="/assets/images/bsj_automation_technology_logo.png"
             alt="BSJ Automation Technology"
-            class="h-12 md:h-14 w-auto object-contain">
+            class="h-12 w-auto object-contain"
+          >
+
         </a>
 
-        <!-- Desktop Navigation -->
-        <div class="hidden lg:flex items-center gap-8">
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-bold text-brand-navy">
 
-          <a href="index.html"
-            class="text-sm font-bold text-brand-blue">
-            Home
-          </a>
+          <a href="#" class="hover:text-brand-blue">Home</a>
+          <a href="#products" class="hover:text-brand-blue">Products</a>
+          <a href="#industries" class="hover:text-brand-blue">Industries</a>
+          <a href="#contact" class="hover:text-brand-blue">Contact</a>
 
-          <a href="about.html"
-            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
-            About Us
-          </a>
+        </nav>
 
-          <a href="products.html"
-            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
-            Products
-          </a>
+        <a
+          href="#contact"
+          class="hidden lg:inline-flex bg-brand-navy text-white px-6 py-3 rounded-lg text-sm font-bold hover:bg-brand-blue transition">
+          Enquire Now
+        </a>
 
-          <a href="services.html"
-            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
-            Services
-          </a>
-
-          <a href="contact.html"
-            class="text-sm font-semibold text-slate-600 hover:text-brand-blue transition">
-            Contact Us
-          </a>
-
-        </div>
-
-        <!-- Contact Button -->
-        <div class="hidden lg:block">
-          <a
-            href="contact.html"
-            class="inline-flex items-center gap-3 bg-brand-navy hover:bg-brand-blue text-white text-sm font-bold px-6 py-3.5 rounded transition duration-300">
-
-            Get In Touch
-            <span class="text-brand-amber">↗</span>
-
-          </a>
-        </div>
-
-        <!-- Mobile Menu Button -->
         <button
-          id="menuBtn"
-          type="button"
-          class="lg:hidden w-11 h-11 flex items-center justify-center border border-slate-200 rounded text-brand-navy hover:bg-slate-50 transition"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-          aria-controls="mobileMenu">
-
-          <svg
-            id="menuIcon"
-            xmlns="http://www.w3.org/2000/svg"
-            width="23"
-            height="23"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round">
-
-            <path d="M4 6h16M4 12h16M4 18h16"/>
-
-          </svg>
-
+          id="menuButton"
+          class="lg:hidden text-brand-navy text-3xl"
+          aria-label="Toggle navigation">
+          ☰
         </button>
 
-      </nav>
+      </div>
 
-      <!-- Mobile Navigation -->
-      <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-100 py-5">
+      <nav id="mobileMenu" class="mobile-menu lg:hidden pb-5">
 
-        <div class="flex flex-col gap-1">
+        <div class="flex flex-col gap-4 text-sm font-bold text-brand-navy">
 
-          <a href="index.html"
-            class="px-4 py-3 rounded text-brand-blue font-bold bg-blue-50">
-            Home
-          </a>
+          <a href="#" class="py-2">Home</a>
+          <a href="#products" class="py-2">Products</a>
+          <a href="#industries" class="py-2">Industries</a>
+          <a href="#contact" class="py-2">Contact</a>
 
-          <a href="about.html"
-            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
-            About Us
-          </a>
-
-          <a href="products.html"
-            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
-            Products
-          </a>
-
-          <a href="services.html"
-            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
-            Services
-          </a>
-
-          <a href="contact.html"
-            class="px-4 py-3 rounded text-slate-700 font-semibold hover:bg-slate-50">
-            Contact Us
-          </a>
-
-          <a href="contact.html"
-            class="mt-3 bg-brand-navy hover:bg-brand-blue text-white text-center font-bold py-4 rounded transition">
-            Get In Touch ↗
+          <a href="#contact" class="bg-brand-navy text-white px-5 py-3 rounded-lg text-center">
+            Enquire Now
           </a>
 
         </div>
 
-      </div>
+      </nav>
 
     </div>
 
   </header>
 
 
-  <!-- ===================================== -->
-  <!-- HERO SECTION: AUXILIARY EQUIPMENT -->
-  <!-- ===================================== -->
+  <!-- HERO -->
+  <section class="relative overflow-hidden bg-brand-navy">
 
-  <section
-    class="relative min-h-[650px] lg:min-h-[720px] flex items-center bg-brand-navy overflow-hidden">
-
-    <!-- Background Image -->
-    <img
-      src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2000&q=85"
-      alt="Industrial auxiliary equipment"
-      class="absolute inset-0 w-full h-full object-cover">
-
-    <!-- Dark Overlay -->
-    <div
-      class="absolute inset-0 bg-gradient-to-r from-[#07182E]/95 via-[#07182E]/80 to-[#07182E]/20">
+    <div class="absolute inset-0 opacity-20"
+      style="background:radial-gradient(circle at 80% 30%,#3b82f6,transparent 40%)">
     </div>
 
-    <!-- Hero Content -->
-    <div class="relative max-w-7xl mx-auto px-6 lg:px-8 py-24 w-full">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-24 md:py-32 relative">
 
       <div class="max-w-3xl">
 
-        <div class="flex items-center gap-3 mb-8">
-
-          <span class="w-10 h-[2px] bg-brand-amber"></span>
-
-          <p class="text-xs md:text-sm uppercase tracking-[.22em] text-blue-100 font-bold">
-            Industrial Auxiliary Equipment
-          </p>
-
-        </div>
-
-        <h1 class="text-4xl sm:text-5xl lg:text-7xl leading-[1.13] font-extrabold text-white tracking-tight">
-
-          Advanced
-          <span class="text-brand-amber">Auxiliary</span>
-
-          <br>
-
-          Equipment Solutions.
-
-        </h1>
-
-        <p class="mt-7 max-w-2xl text-base md:text-lg leading-8 text-slate-200">
-
-          Reliable industrial auxiliary equipment designed for
-          efficient mold temperature control, consistent heating
-          performance and modern manufacturing processes.
-
+        <p class="text-brand-amber text-xs font-extrabold uppercase tracking-[.25em] mb-6">
+          Industrial Auxiliary Equipment
         </p>
 
-        <div class="mt-10 flex flex-wrap gap-4">
+        <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+          Precision Automation.
+          <span class="text-blue-300">Smarter Manufacturing.</span>
+        </h1>
+
+        <p class="text-slate-300 text-base md:text-lg leading-8 mt-7 max-w-2xl">
+          Reliable industrial auxiliary equipment designed to support
+          efficient manufacturing, consistent production and better
+          process performance.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-9">
 
           <a
-            href="products.html"
-            class="bg-brand-amber hover:bg-amber-500 text-brand-navy px-8 py-4 text-sm font-extrabold rounded transition duration-300">
-
-            Explore Equipment
-            <span class="ml-2">↗</span>
-
+            href="#products"
+            class="bg-brand-amber text-brand-navy font-extrabold px-7 py-4 rounded-lg hover:bg-yellow-400 transition">
+            Explore Products
           </a>
 
           <a
-            href="contact.html"
-            class="border border-white/50 hover:bg-white hover:text-brand-navy text-white px-8 py-4 text-sm font-bold rounded transition duration-300">
-
-            Enquire Now
-
+            href="#contact"
+            class="border border-white/40 text-white font-bold px-7 py-4 rounded-lg hover:bg-white hover:text-brand-navy transition">
+            Contact Us
           </a>
 
         </div>
@@ -250,289 +174,137 @@
 
     </div>
 
-    <!-- Equipment Badge -->
-    <div class="absolute bottom-0 right-0 hidden md:block bg-brand-amber px-10 py-6">
-
-      <p class="text-xs uppercase tracking-widest font-bold text-brand-navy">
-        Industrial Equipment
-      </p>
-
-      <p class="text-2xl font-extrabold text-brand-navy mt-1">
-        Precision Performance
-      </p>
-
-    </div>
-
   </section>
 
 
-
-  <!-- ===================================== -->
   <!-- PRODUCTS -->
-  <!-- ===================================== -->
-
   <section id="products" class="py-24 bg-slate-50">
 
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-      <!-- Section Heading -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+      <!-- SECTION HEADING -->
+      <div class="max-w-3xl mb-12">
 
-        <div class="max-w-2xl">
+        <p class="text-brand-blue text-xs uppercase tracking-[.2em] font-extrabold">
+          Our Product Range
+        </p>
 
-          <p class="text-brand-blue text-xs uppercase tracking-[.2em] font-extrabold">
-            Our Product Range
-          </p>
+        <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mt-5 leading-tight">
+          Industrial Auxiliary Equipment
+        </h2>
 
-          <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mt-5">
-
-            Industrial Solutions
-            <span class="text-brand-blue">Built for Performance.</span>
-
-          </h2>
-
-          <p class="text-slate-500 leading-7 mt-5">
-
-            Explore our mold temperature control solutions
-            for different industrial heating requirements.
-
-          </p>
-
-        </div>
-
-        <a
-          href="products.html"
-          class="text-brand-blue font-extrabold text-sm border-b-2 border-brand-amber pb-2 self-start">
-
-          View All Products ↗
-
-        </a>
+        <p class="text-slate-500 leading-8 mt-5">
+          Explore our range of industrial equipment for plastic processing,
+          temperature control, material handling, drying, mixing and
+          manufacturing applications.
+        </p>
 
       </div>
 
 
-      <!-- Product Grid -->
-   
-<!-- Product Grid -->
-<div class="grid md:grid-cols-2 gap-8 lg:gap-10">
+      <!-- FILTER AND COUNT -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
 
-  <!-- WATER TYPE PRODUCT -->
-  <article id="water-type"
-    class="group bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-brand-blue/40 transition-all duration-500">
+        <div class="w-full md:w-96">
 
-    <!-- Product Image -->
-    <div class="relative h-[330px] md:h-[390px] overflow-hidden bg-slate-100 flex items-center justify-center">
+          <label for="productCategory"
+            class="block text-sm font-extrabold text-brand-navy mb-3">
+            Filter by Product Category
+          </label>
 
-      <img
-        src="/assets/images/54.jpg"
-        alt="Water-Type Mold Temperature Controller"
-        class="w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-105">
+          <select
+            id="productCategory"
+            class="w-full bg-white border border-slate-300 text-brand-navy text-sm font-bold rounded-lg px-5 py-4 outline-none focus:border-brand-blue focus:ring-4 focus:ring-blue-100">
 
-      <span class="absolute top-5 left-5 bg-brand-navy text-white px-4 py-2 text-xs font-extrabold uppercase tracking-wider rounded">
-        Water Type
-      </span>
+            <option value="all">All Products</option>
+            <option value="temperature">Temperature Controllers</option>
+            <option value="dehumidifier">Dehumidifiers</option>
+            <option value="dryer">Hopper Dryers</option>
+            <option value="loader">Material Loading Equipment</option>
+            <option value="chiller">Industrial Chillers</option>
+            <option value="granulator">Granulators &amp; Pulverizers</option>
+            <option value="dosing">Dosing &amp; Measuring Equipment</option>
+            <option value="mixing">Mixing &amp; Screening Equipment</option>
 
-      <span class="absolute bottom-5 right-5 bg-white/90 backdrop-blur text-brand-navy text-xs font-bold px-4 py-2 rounded shadow-sm">
-        Mold Temperature Controller
-      </span>
+          </select>
 
-    </div>
-
-    <!-- Product Information -->
-    <div class="p-7 md:p-8">
-
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-
-        <div>
-          <p class="text-xs uppercase tracking-[.18em] font-extrabold text-brand-blue mb-3">
-            Industrial Equipment
-          </p>
-
-          <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy leading-snug">
-            Water-Type Mold Temperature Controller
-          </h3>
         </div>
 
-        <a
-          href="/water-type-mold-temperature-controller.html"
-          class="shrink-0 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg transition-all duration-300 group/button">
-
-          View Details
-
-          <span class="text-brand-amber text-lg transition-transform duration-300 group-hover/button:translate-x-1">
-            →
-          </span>
-
-        </a>
+        <p id="productCount" class="text-sm font-bold text-slate-500">
+          Showing 17 products
+        </p>
 
       </div>
 
-      <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
 
-    </div>
-
-  </article>
-
-
-  <!-- OIL TYPE PRODUCT -->
-  <article id="oil-type"
-    class="group bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-brand-blue/40 transition-all duration-500">
-
-    <!-- Product Image -->
-    <div class="relative h-[330px] md:h-[390px] overflow-hidden bg-slate-100 flex items-center justify-center">
-
-      <img
-        src="/assets/images/55.jpg"
-        alt="Oil-Type Mold Temperature Controller"
-        class="w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-105">
-
-      <span class="absolute top-5 left-5 bg-brand-navy text-white px-4 py-2 text-xs font-extrabold uppercase tracking-wider rounded">
-        Oil Type
-      </span>
-
-      <span class="absolute bottom-5 right-5 bg-white/90 backdrop-blur text-brand-navy text-xs font-bold px-4 py-2 rounded shadow-sm">
-        Mold Temperature Controller
-      </span>
-
-    </div>
-
-    <!-- Product Information -->
-    <div class="p-7 md:p-8">
-
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-
-        <div>
-          <p class="text-xs uppercase tracking-[.18em] font-extrabold text-brand-blue mb-3">
-            Industrial Equipment
-          </p>
-
-          <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy leading-snug">
-            Oil-Type Mold Temperature Controller
-          </h3>
-        </div>
-
-        <a
-          href="oil-type-mold-temperature-controller.html"
-          class="shrink-0 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg transition-all duration-300 group/button">
-
-          View Details
-
-          <span class="text-brand-amber text-lg transition-transform duration-300 group-hover/button:translate-x-1">
-            →
-          </span>
-
-        </a>
+      <!-- PRODUCT GRID -->
+      <div id="productGrid" class="grid md:grid-cols-3 gap-8 lg:gap-10">
 
       </div>
 
-      <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
-
-    </div>
-
-  </article>
-
-</div>
+      <div id="noProducts" class="hidden text-center py-16">
+        <p class="text-xl font-bold text-brand-navy">No products found.</p>
+      </div>
 
     </div>
 
   </section>
 
 
-  <!-- ===================================== -->
   <!-- INDUSTRIES -->
-  <!-- ===================================== -->
-
-  <section class="py-24 bg-white">
+  <section id="industries" class="py-24 bg-white">
 
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-      <div class="max-w-2xl mb-14">
+      <div class="max-w-3xl mb-14">
 
         <p class="text-brand-blue text-xs uppercase tracking-[.2em] font-extrabold">
-          Industries We Serve
+          Applications
         </p>
 
         <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy mt-5">
-
-          Supporting Multiple
-          <span class="text-brand-blue">Industries.</span>
-
+          Industries We Serve
         </h2>
+
+        <p class="text-slate-500 leading-8 mt-5">
+          Supporting industrial manufacturing requirements across
+          multiple application sectors.
+        </p>
 
       </div>
 
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-
-        <!-- Automotive -->
-        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
-
-          <span class="text-brand-amber font-extrabold text-sm">
-            01
-          </span>
-
-          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
-            Automotive
-          </h3>
-
+        <div class="p-8 bg-slate-50 border border-slate-200 rounded-xl">
+          <div class="text-3xl mb-5">🚗</div>
+          <h3 class="text-lg font-extrabold text-brand-navy">Automotive</h3>
           <p class="text-sm text-slate-500 leading-7 mt-3">
-            Tooling solutions for automotive component manufacturing.
+            Equipment for automotive component manufacturing and processing.
           </p>
-
         </div>
 
-
-        <!-- Electronics -->
-        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
-
-          <span class="text-brand-amber font-extrabold text-sm">
-            02
-          </span>
-
-          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
-            Electronics
-          </h3>
-
+        <div class="p-8 bg-slate-50 border border-slate-200 rounded-xl">
+          <div class="text-3xl mb-5">⚡</div>
+          <h3 class="text-lg font-extrabold text-brand-navy">Electronics</h3>
           <p class="text-sm text-slate-500 leading-7 mt-3">
-            Precision manufacturing solutions for electronic components.
+            Auxiliary equipment for electronic component production.
           </p>
-
         </div>
 
-
-        <!-- Smart Home -->
-        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
-
-          <span class="text-brand-amber font-extrabold text-sm">
-            03
-          </span>
-
-          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
-            Smart Home
-          </h3>
-
+        <div class="p-8 bg-slate-50 border border-slate-200 rounded-xl">
+          <div class="text-3xl mb-5">🏠</div>
+          <h3 class="text-lg font-extrabold text-brand-navy">Home Appliances</h3>
           <p class="text-sm text-slate-500 leading-7 mt-3">
-            Tooling for smart home and connected product applications.
+            Manufacturing support for plastic components and appliances.
           </p>
-
         </div>
 
-
-        <!-- Healthcare -->
-        <div class="border border-slate-200 p-7 hover:border-brand-blue hover:shadow-lg transition">
-
-          <span class="text-brand-amber font-extrabold text-sm">
-            04
-          </span>
-
-          <h3 class="text-xl font-extrabold text-brand-navy mt-6">
-            Healthcare
-          </h3>
-
+        <div class="p-8 bg-slate-50 border border-slate-200 rounded-xl">
+          <div class="text-3xl mb-5">🏥</div>
+          <h3 class="text-lg font-extrabold text-brand-navy">Healthcare</h3>
           <p class="text-sm text-slate-500 leading-7 mt-3">
-            Injection mold solutions for healthcare-related applications.
+            Equipment for plastic processing applications in healthcare products.
           </p>
-
         </div>
 
       </div>
@@ -542,135 +314,118 @@
   </section>
 
 
-  <!-- ===================================== -->
   <!-- CONTACT CTA -->
-  <!-- ===================================== -->
+  <section id="contact" class="py-24 bg-brand-navy">
 
-  <section class="bg-brand-navy py-20">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-10">
 
-      <div>
+        <div class="max-w-2xl">
 
-        <p class="text-brand-amber uppercase text-xs tracking-[.2em] font-extrabold">
-          Let's Work Together
-        </p>
+          <p class="text-brand-amber text-xs uppercase tracking-[.2em] font-extrabold">
+            Get In Touch
+          </p>
 
-        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-4">
-          Have a Manufacturing Project?
-        </h2>
+          <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-5 leading-tight">
+            Looking for Industrial Equipment?
+          </h2>
 
-        <p class="text-slate-300 mt-4 leading-7">
-          Connect with our team to discuss your requirements.
-        </p>
+          <p class="text-slate-300 leading-8 mt-6">
+            Contact our team to discuss your equipment requirements
+            and product enquiries.
+          </p>
+
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+
+          <a
+            href="mailto:info@bsjinida.com"
+            class="bg-brand-amber text-brand-navy font-extrabold px-7 py-4 rounded-lg hover:bg-yellow-400 transition">
+            Send an Enquiry
+          </a>
+
+          <a
+            href="tel:+917498714509"
+            class="border border-white/40 text-white font-bold px-7 py-4 rounded-lg hover:bg-white hover:text-brand-navy transition">
+            Call Us
+          </a>
+
+        </div>
 
       </div>
-
-      <a
-        href="mailto:info@bsjinida.com"
-        class="shrink-0 bg-brand-amber hover:bg-amber-500 text-brand-navy font-extrabold px-8 py-4 transition">
-
-        Contact Our Team ↗
-
-      </a>
 
     </div>
 
   </section>
 
 
-  <!-- ===================================== -->
   <!-- FOOTER -->
-  <!-- ===================================== -->
+  <footer class="bg-[#071629] text-white pt-16 pb-8">
 
-  <footer class="bg-[#07182E] text-slate-400">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 pb-14">
 
-      <div class="grid md:grid-cols-3 gap-12">
-
-        <!-- Company -->
         <div>
 
           <img
             src="/assets/images/bsj_automation_technology_logo.png"
-            alt="BSJ Automation"
-            class="h-14 w-auto object-contain brightness-0 invert">
+            alt="BSJ Automation Technology"
+            class="h-14 w-auto object-contain mb-6"
+          >
 
-          <p class="text-sm leading-7 mt-6 max-w-sm">
-
+          <p class="text-slate-400 text-sm leading-7">
             Precision Automation. Smarter Manufacturing.
-            Engineering industrial solutions for modern manufacturing.
-
+            Industrial auxiliary equipment and manufacturing solutions.
           </p>
 
         </div>
 
-
-        <!-- Quick Links -->
         <div>
 
-          <h3 class="text-white font-extrabold mb-6">
-            Quick Links
-          </h3>
+          <h3 class="font-extrabold text-white mb-6">Quick Links</h3>
 
-          <div class="flex flex-col gap-4 text-sm">
+          <div class="flex flex-col gap-4 text-sm text-slate-400">
 
-            <a href="index.html" class="hover:text-brand-amber transition">
-              Home
-            </a>
-
-            <a href="about.html" class="hover:text-brand-amber transition">
-              About Us
-            </a>
-
-            <a href="products.html" class="hover:text-brand-amber transition">
-              Products
-            </a>
-
-            <a href="services.html" class="hover:text-brand-amber transition">
-              Services
-            </a>
-
-            <a href="contact.html" class="hover:text-brand-amber transition">
-              Contact Us
-            </a>
+            <a href="#" class="hover:text-white">Home</a>
+            <a href="#products" class="hover:text-white">Products</a>
+            <a href="#industries" class="hover:text-white">Industries</a>
+            <a href="#contact" class="hover:text-white">Contact</a>
 
           </div>
 
         </div>
 
-
-        <!-- Contact Information -->
         <div>
 
-          <h3 class="text-white font-extrabold mb-6">
-            Contact Information
-          </h3>
+          <h3 class="font-extrabold text-white mb-6">Product Categories</h3>
 
-          <div class="space-y-4 text-sm leading-7">
+          <div class="flex flex-col gap-4 text-sm text-slate-400">
 
-            <p>📍 Pune, India</p>
+            <a href="#products" data-category-link="temperature" class="hover:text-white">Temperature Controllers</a>
+            <a href="#products" data-category-link="dehumidifier" class="hover:text-white">Dehumidifiers</a>
+            <a href="#products" data-category-link="dryer" class="hover:text-white">Hopper Dryers</a>
+            <a href="#products" data-category-link="granulator" class="hover:text-white">Granulators &amp; Pulverizers</a>
 
-            <p>
-              <a
-                href="mailto:info@bsjinida.com"
-                class="hover:text-brand-amber transition">
+          </div>
 
-                info@bsjinida.com
+        </div>
 
-              </a>
-            </p>
+        <div>
 
-            <p>
-              <a
-                href="tel:+917498714509"
-                class="hover:text-brand-amber transition">
+          <h3 class="font-extrabold text-white mb-6">Contact Information</h3>
 
-                +91 7498714509
+          <div class="flex flex-col gap-4 text-sm text-slate-400">
 
-              </a>
-            </p>
+            <a href="mailto:info@bsjinida.com" class="hover:text-white">
+              info@bsjinida.com
+            </a>
+
+            <a href="tel:+917498714509" class="hover:text-white">
+              +91 7498714509
+            </a>
 
           </div>
 
@@ -678,17 +433,11 @@
 
       </div>
 
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between gap-4 text-xs text-slate-500">
 
-      <!-- Copyright -->
-      <div class="border-t border-white/10 mt-12 pt-7 flex flex-col md:flex-row justify-between gap-4 text-xs">
+        <p>© <span id="currentYear"></span> BSJ Automation Technology Limited. All rights reserved.</p>
 
-        <p>
-          © 2026 B.S.J Automation Technology Limited. All rights reserved.
-        </p>
-
-        <p>
-          Precision Automation. Smarter Manufacturing.
-        </p>
+        <p>Precision Automation. Smarter Manufacturing.</p>
 
       </div>
 
@@ -697,49 +446,324 @@
   </footer>
 
 
-  <!-- ===================================== -->
-  <!-- MOBILE MENU SCRIPT -->
-  <!-- ===================================== -->
-
+  <!-- JAVASCRIPT -->
   <script>
 
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const menuIcon = document.getElementById('menuIcon');
+    // =====================================
+    // PRODUCT DATA
+    // Names follow the BSJ catalogue list.
+    // =====================================
 
-    menuBtn.addEventListener('click', () => {
+    const products = [
 
-      const isOpen = !mobileMenu.classList.contains('hidden');
+      {
+        id: "hrtc",
+        name: "HRTC Hot Runner Temperature Controller",
+        category: "temperature",
+        categoryName: "Temperature Controller",
+        image: "/assets/images/53.jpg",
+        imageAlt: "HRTC Hot Runner Temperature Controller"
+      },
 
-      mobileMenu.classList.toggle('hidden');
+      {
+        id: "water",
+        name: "Water-Type Mold Temperature Controller",
+        category: "temperature",
+        categoryName: "Mold Temperature Controller",
+        image: "/assets/images/54.jpg",
+        imageAlt: "Water-Type Mold Temperature Controller"
+      },
 
-      menuBtn.setAttribute(
-        'aria-expanded',
-        String(!isOpen)
-      );
+      {
+        id: "oil",
+        name: "Oil-Type Mold Temperature Controller",
+        category: "temperature",
+        categoryName: "Mold Temperature Controller",
+        image: "/assets/images/55.jpg",
+        imageAlt: "Oil-Type Mold Temperature Controller"
+      },
 
-      menuIcon.innerHTML = isOpen
-        ? '<path d="M4 6h16M4 12h16M4 18h16"/>'
-        : '<path d="m18 6-12 12M6 6l12 12"/>';
+      {
+        id: "nd",
+        name: "ND Series Honeycomb Rotor Dehumidifier",
+        category: "dehumidifier",
+        categoryName: "Plastic Material Dehumidifier",
+        image: "/assets/images/63.jpg",
+        imageAlt: "ND Series Honeycomb Rotor Dehumidifier"
+      },
 
-    });
+      {
+        id: "nsd",
+        name: "NSD Series Three-in-One Dehumidifying, Drying and Feeding Machine",
+        category: "dehumidifier",
+        categoryName: "Dehumidifier / Dryer / Feeder",
+        image: "/assets/images/69.jpg",
+        imageAlt: "NSD Series Three-in-One Machine"
+      },
+
+      {
+        id: "standard-hopper-dryer",
+        name: "Standard Hopper Dryer",
+        category: "dryer",
+        categoryName: "Plastic Material Dryer",
+        image: "/assets/images/72.jpg",
+        imageAlt: "Standard Hopper Dryer"
+      },
+
+      {
+        id: "stainless-hopper-dryer",
+        name: "Stainless Steel Hopper Dryer",
+        category: "dryer",
+        categoryName: "Plastic Material Dryer",
+        image: "/assets/images/73.jpg",
+        imageAlt: "Stainless Steel Hopper Dryer"
+      },
+
+      {
+        id: "nal",
+        name: "NAL Suction Machine Series",
+        category: "loader",
+        categoryName: "Automatic Material Loader",
+        image: null,
+        imageAlt: "NAL Suction Machine Series"
+      },
+
+      {
+        id: "chiller",
+        name: "Industrial Chiller Series",
+        category: "chiller",
+        categoryName: "Industrial Chiller",
+        image: "/assets/images/65.jpg",
+        imageAlt: "Industrial Chiller Series"
+      },
+
+      {
+        id: "npm",
+        name: "NPM Low Speed Granulators",
+        category: "granulator",
+        categoryName: "Plastic Granulator",
+        image: null,
+        imageAlt: "NPM Low Speed Granulators"
+      },
+
+      {
+        id: "medium-speed-pulverizer",
+        name: "Medium Speed Pulverizer",
+        category: "granulator",
+        categoryName: "Plastic Granulator / Pulverizer",
+        image: null,
+        imageAlt: "Medium Speed Pulverizer"
+      },
+
+      {
+        id: "strong-fast-granulators",
+        name: "Strong & Fast Granulators",
+        category: "granulator",
+        categoryName: "Plastic Granulator",
+        image: "/assets/images/56.jpg",
+        imageAlt: "Strong and Fast Granulators"
+      },
+
+      {
+        id: "color-volume-masterbatch",
+        name: "Color Volume Masterbatch Measuring Machine",
+        category: "dosing",
+        categoryName: "Volumetric Doser",
+        image: null,
+        imageAlt: "Color Volume Masterbatch Measuring Machine"
+      },
+
+      {
+        id: "vibrating-screener",
+        name: "Vibrating Screener",
+        category: "mixing",
+        categoryName: "Material Screening Equipment",
+        image: null,
+        imageAlt: "Vibrating Screener"
+      },
+
+      {
+        id: "horizontal-color-mixer",
+        name: "Horizontal Color Mixer",
+        category: "mixing",
+        categoryName: "Plastic Material Mixer",
+        image: null,
+        imageAlt: "Horizontal Color Mixer"
+      },
+
+      {
+        id: "vertical-color-mixer",
+        name: "Vertical Color Mixer",
+        category: "mixing",
+        categoryName: "Plastic Material Mixer",
+        image: null,
+        imageAlt: "Vertical Color Mixer"
+      },
+
+      {
+        id: "vertical-stirrer",
+        name: "Vertical Stirrer",
+        category: "mixing",
+        categoryName: "Plastic Material Mixer",
+        image: null,
+        imageAlt: "Vertical Stirrer"
+      }
+
+    ];
 
 
-    // Close menu after clicking a navigation link
-    mobileMenu.querySelectorAll('a').forEach(link => {
+    // =====================================
+    // PRODUCT CARD
+    // =====================================
 
-      link.addEventListener('click', () => {
 
-        mobileMenu.classList.add('hidden');
+function createProductCard(product) {
 
-        menuBtn.setAttribute('aria-expanded', 'false');
+  const imageContent = product.image
+    ? `
+      <img
+        src="${product.image}"
+        alt="${product.imageAlt}"
+        loading="lazy"
+        class="w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-105"
+        onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+      >
 
-        menuIcon.innerHTML =
-          '<path d="M4 6h16M4 12h16M4 18h16"/>';
+      <div class="hidden absolute inset-0 flex flex-col items-center justify-center bg-slate-100 text-brand-navy p-6 text-center">
+        <span class="text-4xl mb-4">⚙</span>
+        <span class="text-sm font-bold">Product Image</span>
+      </div>
+    `
+    : `
+      <div class="absolute inset-0 flex flex-col items-center justify-center bg-slate-100 text-brand-navy p-6 text-center">
+        <span class="text-4xl mb-4">⚙</span>
+        <span class="text-sm font-bold">Product Image</span>
+        <span class="text-xs text-slate-500 mt-2">Add catalogue image</span>
+      </div>
+    `;
+
+  return `
+    <article
+      id="product-${product.id}"
+      class="product-card group bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-brand-blue/40 transition-all duration-500">
+
+      <!-- PRODUCT IMAGE -->
+      <div class="relative h-[330px] md:h-[390px] overflow-hidden bg-slate-100 flex items-center justify-center">
+
+        ${imageContent}
+
+        <span class="absolute top-5 left-5 bg-brand-navy text-white px-4 py-2 text-xs font-extrabold uppercase tracking-wider rounded">
+          ${product.categoryName}
+        </span>
+
+      </div>
+
+      <!-- PRODUCT DETAILS -->
+      <div class="p-7 md:p-8">
+
+        <p class="text-xs uppercase tracking-[.18em] font-extrabold text-brand-blue mb-3">
+          BSJ Industrial Equipment
+        </p>
+
+        <!-- PRODUCT NAME -->
+        <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy leading-snug">
+          ${product.name}
+        </h3>
+
+        <!-- BUTTON BELOW TITLE -->
+        <a
+          href="mailto:info@bsjinida.com?subject=${encodeURIComponent("Product Enquiry: " + product.name)}"
+          class="mt-6 inline-flex items-center justify-center gap-3 bg-brand-navy hover:bg-brand-blue text-white font-bold text-sm px-6 py-4 rounded-lg whitespace-nowrap transition-all duration-300">
+
+          View Details
+
+          <span class="text-brand-amber text-lg">→</span>
+
+        </a>
+
+        <div class="h-1 w-16 bg-brand-amber mt-7 transition-all duration-500 group-hover:w-28"></div>
+
+      </div>
+
+    </article>
+  `;
+}
+
+
+
+    // =====================================
+    // FILTER AND RENDER
+    // =====================================
+
+    const productGrid = document.getElementById("productGrid");
+    const productCategory = document.getElementById("productCategory");
+    const productCount = document.getElementById("productCount");
+    const noProducts = document.getElementById("noProducts");
+
+    function renderProducts() {
+
+      const selectedCategory = productCategory.value;
+
+      const filteredProducts = selectedCategory === "all"
+        ? products
+        : products.filter(product => product.category === selectedCategory);
+
+      productGrid.innerHTML = filteredProducts
+        .map(product => createProductCard(product))
+        .join("");
+
+      productCount.textContent =
+        `Showing ${filteredProducts.length} of ${products.length} products`;
+
+      noProducts.classList.toggle("hidden", filteredProducts.length !== 0);
+
+    }
+
+    productCategory.addEventListener("change", renderProducts);
+
+    renderProducts();
+
+
+    // =====================================
+    // FOOTER CATEGORY LINKS
+    // =====================================
+
+    document.querySelectorAll("[data-category-link]").forEach(link => {
+
+      link.addEventListener("click", () => {
+
+        productCategory.value = link.dataset.categoryLink;
+        renderProducts();
 
       });
 
     });
+
+
+    // =====================================
+    // MOBILE MENU
+    // =====================================
+
+    const menuButton = document.getElementById("menuButton");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuButton.addEventListener("click", () => {
+      mobileMenu.classList.toggle("active");
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.remove("active");
+      });
+    });
+
+
+    // =====================================
+    // CURRENT YEAR
+    // =====================================
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
 
   </script>
 
